@@ -1,0 +1,53 @@
+{
+  "matches": {
+    "matches_raw_rows": 756,
+    "null_cities_before": 7,
+    "null_cities_after": 0,
+    "cities_filled_from_venue": 7,
+    "null_winner_total": 4,
+    "null_winner_no_result": 4,
+    "null_pom_no_result": 4,
+    "matches_cleaned_rows": 756,
+    "matches_with_ball_data": 636,
+    "matches_without_ball_data": 120
+  },
+  "deliveries": {
+    "deliveries_raw_rows": 150460,
+    "orphan_match_ids": 0,
+    "raw_exact_duplicate_rows": 1,
+    "raw_dup_key_rows": 18,
+    "super_over_balls": 81,
+    "super_over_matches": 7,
+    "deliveries_cleaned_rows": 150460,
+    "post_fix_dup_keys": 0
+  },
+  "short_innings": {
+    "total_regular_innings": 1270,
+    "innings_under_20_overs": 449,
+    "successful_chases": 317,
+    "all_out_10_wickets": 95,
+    "dl_applied_shortened": 24,
+    "no_result_shortened": 2,
+    "pre_reduced_or_9wkt_absent": 18
+  },
+  "key_test_cases": {
+    "not_out_innings_count": 2135,
+    "retired_hurt_excluded_from_dismissals": 9,
+    "batters_with_zero_dismissals_null_avg": 26,
+    "top15_season_batting_rank_tie_rows": 15,
+    "top15_season_bowling_rank_tie_rows": 111
+  },
+  "row_counts": {
+    "matches_cleaned": 756,
+    "deliveries_cleaned": 150460,
+    "dim_player": 512,
+    "dim_team": 13,
+    "dim_venue": 33,
+    "dim_season": 12,
+    "batting_innings": 9550,
+    "bowling_innings": 7571,
+    "season_batting_summary": 1533,
+    "season_bowling_summary": 1142,
+    "player_name_mapping": 195
+  }
+}

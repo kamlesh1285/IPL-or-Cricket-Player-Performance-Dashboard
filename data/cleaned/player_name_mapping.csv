@@ -1,0 +1,196 @@
+official_name_clean,official_name_raw,deliveries_player_name,player_id,sources,match_status
+AB de Villiers,AB de Villiers,AB de Villiers,26.0,Top_100_batsman,Exact Initial+Surname
+Aaron Finch,Aaron Finch,AJ Finch,38.0,Auction; Top_100_batsman,Exact Initial+Surname
+Abhishek Nayar,Abhishek Nayar,AM Nayar,41.0,Top_100_batsman,Exact Initial+Surname
+Adam Gilchrist,Adam Gilchrist,AC Gilchrist,28.0,Top_100_batsman,Exact Initial+Surname
+Ajinkya Rahane,Ajinkya Rahane,AM Rahane,42.0,Top_100_batsman,Exact Initial+Surname
+Ajit Agarkar,Ajit Agarkar,AB Agarkar,22.0,Top_100_bowlers,Exact Initial+Surname
+Albie Morkel,Albie Morkel,JA Morkel,187.0,Top_100_batsman; Top_100_bowlers,Manual Reviewed
+Ambati Rayudu,Ambati Rayudu,AT Rayudu,54.0,Top_100_batsman,Exact Initial+Surname
+Amit Mishra,Amit Mishra,A Mishra,8.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Amit Singh,Amit Singh,A Singh,13.0,Top_100_bowlers,Manual Reviewed
+Andre Russell,Andre Russell,AD Russell,34.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Andrew Symonds,Andrew Symonds,A Symonds,14.0,Top_100_batsman,Exact Initial+Surname
+Andrew Tye,Andrew Tye,AJ Tye,39.0,Top_100_bowlers,Exact Initial+Surname
+Angelo Mathews,Angelo Mathews,AD Mathews,32.0,Auction; Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Anil Kumble,Anil Kumble,A Kumble,7.0,Top_100_bowlers,Exact Initial+Surname
+Ashish Nehra,Ashish Nehra,A Nehra,11.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Ashok Dinda,Ashok Dinda,AB Dinda,24.0,Top_100_bowlers,Exact Initial+Surname
+Axar Patel,Axar Patel,AR Patel,50.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Axar Rajesh Patel,Axar Rajesh Patel,AR Patel,50.0,Auction,Manual Reviewed
+Azhar Mahmood,Azhar Mahmood,Azhar Mahmood,64.0,Top_100_bowlers,Exact Initial+Surname
+Ben Stokes,Ben Stokes,BA Stokes,75.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Benjamin Stokes,Benjamin Stokes,BA Stokes,75.0,Auction,Manual Reviewed
+Bhuvneshwar Kumar,Bhuvneshwar Kumar,B Kumar,69.0,Top_100_bowlers,Exact Initial+Surname
+Brad Hodge,Brad Hodge,BJ Hodge,83.0,Top_100_batsman,Exact Initial+Surname
+Brendon McCullum,Brendon McCullum,BB McCullum,77.0,Top_100_batsman,Manual Reviewed
+Brett Lee,Brett Lee,B Lee,71.0,Top_100_bowlers,Exact Initial+Surname
+Cameron White,Cameron White,CL White,106.0,Top_100_batsman,Exact Initial+Surname
+Carlos Brathwaite,Carlos Brathwaite,CR Brathwaite,108.0,Auction,Exact Initial+Surname
+Chris Gayle,Chris Gayle,CH Gayle,98.0,Top_100_batsman,Exact Initial+Surname
+Chris Lynn,Chris Lynn,CA Lynn,96.0,Auction; Top_100_batsman,Exact Initial+Surname
+Chris Morris,Chris Morris,CH Morris,99.0,Top_100_bowlers,Exact Initial+Surname
+Chris Woakes,Chris Woakes,CR Woakes,109.0,Auction,Exact Initial+Surname
+Christopher Morris,Christopher Morris,CH Morris,99.0,Auction,Manual Reviewed
+Colin Ingram,Colin Ingram,CA Ingram,95.0,Auction,Exact Initial+Surname
+Corey Anderson,Corey Anderson,CJ Anderson,100.0,Top_100_batsman,Exact Initial+Surname
+Dale Steyn,Dale Steyn,DW Steyn,143.0,Top_100_bowlers,Exact Initial+Surname
+Dan Christian,Dan Christian,DT Christian,141.0,Top_100_bowlers,Exact Initial+Surname
+Daniel Vettori,Daniel Vettori,DL Vettori,131.0,Top_100_bowlers,Exact Initial+Surname
+David Hussey,David Hussey,DJ Hussey,125.0,Top_100_batsman,Exact Initial+Surname
+David Miller,David Miller,DA Miller,115.0,Top_100_batsman,Exact Initial+Surname
+David Warner,David Warner,DA Warner,116.0,Auction; Top_100_batsman,Exact Initial+Surname
+Deepak Chahar,Deepak Chahar,DL Chahar,130.0,Top_100_bowlers,Exact Initial+Surname
+Dhawal Kulkarni,Dhawal Kulkarni,DS Kulkarni,139.0,Top_100_bowlers,Exact Initial+Surname
+Dinesh Karthik,Dinesh Karthik,KD Karthik,218.0,Auction; Top_100_batsman,Manual Reviewed
+Dirk Nannes,Dirk Nannes,DP Nannes,134.0,Top_100_bowlers,Exact Initial+Surname
+Doug Bollinger,Doug Bollinger,DE Bollinger,120.0,Top_100_bowlers,Exact Initial+Surname
+Dwayne Bravo,Dwayne Bravo,DJ Bravo,122.0,Top_100_batsman; Top_100_bowlers,Manual Reviewed
+Dwayne Smith,Dwayne Smith,DR Smith,138.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Eoin Morgan,Eoin Morgan,EJG Morgan,144.0,Top_100_batsman,Exact Initial+Surname
+Faf du Plessis,Faf du Plessis,F du Plessis,147.0,Top_100_batsman,Exact Initial+Surname
+Gautam Gambhir,Gautam Gambhir,G Gambhir,150.0,Top_100_batsman,Exact Initial+Surname
+George Bailey,George Bailey,GJ Bailey,155.0,Top_100_batsman,Exact Initial+Surname
+Glenn Maxwell,Glenn Maxwell,GJ Maxwell,156.0,Auction; Top_100_batsman,Exact Initial+Surname
+Graeme Smith,Graeme Smith,GC Smith,152.0,Top_100_batsman,Exact Initial+Surname
+Harbhajan Singh,Harbhajan Singh,Harbhajan Singh,167.0,Top_100_batsman; Top_100_bowlers,Manual Reviewed
+Hardik Pandya,Hardik Pandya,HH Pandya,164.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Harmeet Singh Bansal,Harmeet Singh Bansal,Harmeet Singh,168.0,Top_100_bowlers,Manual Reviewed
+Harshal Patel,Harshal Patel,HV Patel,166.0,Top_100_bowlers,Exact Initial+Surname
+Hashim Amla,Hashim Amla,HM Amla,165.0,Top_100_batsman,Exact Initial+Surname
+Herschelle Gibbs,Herschelle Gibbs,HH Gibbs,163.0,Top_100_batsman,Exact Initial+Surname
+Imran Tahir,Imran Tahir,Imran Tahir,176.0,Top_100_bowlers,Exact Initial+Surname
+Iqbal Abdulla,Iqbal Abdulla,Iqbal Abdulla,177.0,Top_100_bowlers,Exact Initial+Surname
+Irfan Pathan,Irfan Pathan,IK Pathan,174.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Ishan Kishan,Ishan Kishan,Ishan Kishan,178.0,Top_100_batsman,Exact Initial+Surname
+Ishant Sharma,Ishant Sharma,I Sharma,172.0,Top_100_bowlers,Exact Initial+Surname
+JP Duminy,JP Duminy,JP Duminy,201.0,Top_100_batsman,Exact Initial+Surname
+Jacques Kallis,Jacques Kallis,JH Kallis,195.0,Auction; Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+James Faulkner,James Faulkner,JP Faulkner,202.0,Top_100_bowlers,Exact Initial+Surname
+Jasprit Bumrah,Jasprit Bumrah,JJ Bumrah,196.0,Top_100_bowlers,Exact Initial+Surname
+Jaydev Unadkat,Jaydev Unadkat,JD Unadkat,190.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Jesse Ryder,Jesse Ryder,JD Ryder,189.0,Top_100_batsman,Exact Initial+Surname
+Jofra Archer,Jofra Archer,J Archer,179.0,Top_100_bowlers,Exact Initial+Surname
+Johan Botha,Johan Botha,J Botha,182.0,Top_100_bowlers,Exact Initial+Surname
+Jos Buttler,Jos Buttler,JC Buttler,188.0,Top_100_batsman,Exact Initial+Surname
+KL Rahul,KL Rahul,KL Rahul,224.0,Auction; Top_100_batsman,Manual Reviewed
+Kagiso Rabada,Kagiso Rabada,K Rabada,210.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Kane Williamson,Kane Williamson,KS Williamson,229.0,Top_100_batsman,Exact Initial+Surname
+Karn Sharma,Karn Sharma,KV Sharma,230.0,Top_100_bowlers,Exact Initial+Surname
+Karun Nair,Karun Nair,KK Nair,223.0,Top_100_batsman,Exact Initial+Surname
+Kedar Jadhav,Kedar Jadhav,KM Jadhav,225.0,Top_100_batsman,Exact Initial+Surname
+Kevin Pietersen,Kevin Pietersen,KP Pietersen,228.0,Auction; Top_100_batsman,Exact Initial+Surname
+Kevon Cooper,Kevon Cooper,KK Cooper,222.0,Top_100_bowlers,Exact Initial+Surname
+Kieron Pollard,Kieron Pollard,KA Pollard,213.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Krunal Pandya,Krunal Pandya,KH Pandya,220.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Kuldeep Yadav,Kuldeep Yadav,Kuldeep Yadav,235.0,Top_100_bowlers,Exact Initial+Surname
+Kumar Sangakkara,Kumar Sangakkara,KC Sangakkara,217.0,Top_100_batsman,Exact Initial+Surname
+Lakshmipathy Balaji,Lakshmipathy Balaji,L Balaji,237.0,Top_100_bowlers,Exact Initial+Surname
+Lasith Malinga,LasithMalinga,SL Malinga,420.0,Top_100_bowlers,Manual Reviewed
+Lendl Simmons,Lendl Simmons,LMP Simmons,244.0,Top_100_batsman,Exact Initial+Surname
+M. Ashwin,M. Ashwin,M Ashwin,248.0,Auction,Manual Reviewed
+MF Maharoof,MF Maharoof,MF Maharoof,270.0,Top_100_bowlers,Exact Initial+Surname
+MS Dhoni,MS Dhoni,MS Dhoni,288.0,Top_100_batsman,Manual Reviewed
+Mahela Jayawardene,Mahela Jayawardene,DPMD Jayawardene,136.0,Top_100_batsman,Manual Reviewed
+Manan Vohra,Manan Vohra,M Vohra,259.0,Top_100_batsman,Exact Initial+Surname
+Mandeep Singh,Mandeep Singh,Mandeep Singh,292.0,Top_100_batsman,Exact Initial+Surname
+Manish Pandey,Manish Pandey,MK Pandey,278.0,Auction; Top_100_batsman,Exact Initial+Surname
+Manoj Tiwary,Manoj Tiwary,MK Tiwary,279.0,Top_100_batsman,Exact Initial+Surname
+Manpreet Gony,Manpreet Gony,MS Gony,289.0,Top_100_bowlers,Exact Initial+Surname
+Manvinder Bisla,Manvinder Bisla,MS Bisla,287.0,Top_100_batsman,Exact Initial+Surname
+Matthew Hayden,Matthew Hayden,ML Hayden,280.0,Top_100_batsman,Exact Initial+Surname
+Mayank Agarwal,Mayank Agarwal,MA Agarwal,261.0,Top_100_batsman,Exact Initial+Surname
+Michael Hussey,Michael Hussey,MEK Hussey,269.0,Top_100_batsman,Exact Initial+Surname
+Mitchell Johnson,Mitchell Johnson,MG Johnson,271.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Mitchell Marsh,Mitchell Marsh,MR Marsh,286.0,Auction,Manual Reviewed
+Mitchell McClenaghan,Mitchell McClenaghan,MJ McClenaghan,277.0,Top_100_bowlers,Manual Reviewed
+Mitchell Starc,Mitchell Starc,MA Starc,263.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Mohammad Shami,Mohammad Shami,Mohammed Shami,299.0,Top_100_bowlers,Exact Initial+Surname
+Mohammed Siraj,Mohammed Siraj,Mohammed Siraj,300.0,Top_100_bowlers,Exact Initial+Surname
+Mohit Sharma,Mohit Sharma,MM Sharma,282.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Moises Henriques,Moises Henriques,MC Henriques,265.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Morne Morkel,Morne Morkel,M Morkel,253.0,Top_100_bowlers,Exact Initial+Surname
+Munaf Patel,Munaf Patel,MM Patel,281.0,Top_100_bowlers,Exact Initial+Surname
+Murali Kartik,Murali Kartik,M Kartik,250.0,Top_100_bowlers,Exact Initial+Surname
+Murali Vijay,Murali Vijay,M Vijay,258.0,Auction; Top_100_batsman,Exact Initial+Surname
+Muttiah Muralitharan,Muttiah Muralitharan,M Muralitharan,254.0,Top_100_bowlers,Exact Initial+Surname
+Naman Ojha,Naman Ojha,NV Ojha,312.0,Top_100_batsman,Exact Initial+Surname
+Nathan Coulter-Nile,Nathan Coulter-Nile,NM Coulter-Nile,310.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Nitish Rana,Nitish Rana,N Rana,302.0,Top_100_batsman,Exact Initial+Surname
+Parthiv Patel,Parthiv Patel,PA Patel,325.0,Top_100_batsman,Exact Initial+Surname
+Parvinder Awana,Parvinder Awana,P Awana,316.0,Top_100_bowlers,Exact Initial+Surname
+Pat Cummins,Pat Cummins,PJ Cummins,329.0,Auction,Manual Reviewed
+Patrick Cummins,Patrick Cummins,PJ Cummins,329.0,Auction,Manual Reviewed
+Pawan Negi,Pawan Negi,P Negi,319.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Piyush Chawla,Piyush Chawla,PP Chawla,332.0,Auction; Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Pradeep Sangwan,Pradeep Sangwan,PJ Sangwan,330.0,Top_100_bowlers,Exact Initial+Surname
+Pragyan Ojha,Pragyan Ojha,PP Ojha,333.0,Top_100_bowlers,Exact Initial+Surname
+Praveen Kumar,Praveen Kumar,P Kumar,318.0,Top_100_bowlers,Manual Reviewed
+Pravin Tambe,Pravin Tambe,PV Tambe,336.0,Top_100_bowlers,Exact Initial+Surname
+Prithvi Shaw,Prithvi Shaw,P Shaw,323.0,Top_100_batsman,Exact Initial+Surname
+Quinton de Kock,Quinton de Kock,Q de Kock,339.0,Top_100_batsman,Exact Initial+Surname
+RP Singh,RP Singh,RP Singh,366.0,Top_100_bowlers,Exact Initial+Surname
+Rahul Dravid,Rahul Dravid,R Dravid,344.0,Top_100_batsman,Exact Initial+Surname
+Rahul Sharma,Rahul Sharma,R Sharma,350.0,Top_100_bowlers,Manual Reviewed
+Rahul Tripathi,Rahul Tripathi,RA Tripathi,356.0,Top_100_batsman,Exact Initial+Surname
+Rajat Bhatia,Rajat Bhatia,R Bhatia,341.0,Top_100_bowlers,Exact Initial+Surname
+Rashid Khan,Rashid Khan,Rashid Khan,381.0,Top_100_bowlers,Exact Initial+Surname
+Rashid Khan Arman,Rashid Khan Arman,Rashid Khan,381.0,Auction,Manual Reviewed
+Ravi Bopara,Ravi Bopara,RS Bopara,374.0,Top_100_batsman,Exact Initial+Surname
+Ravichandran Ashwin,Ravichandran Ashwin,R Ashwin,340.0,Top_100_bowlers,Exact Initial+Surname
+Ravindra Jadeja,Ravindra Jadeja,RA Jadeja,354.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Rishabh Pant,Rishabh Pant,RR Pant,369.0,Top_100_batsman,Exact Initial+Surname
+Robin Uthappa,Robin Uthappa,RV Uthappa,379.0,Auction; Top_100_batsman,Exact Initial+Surname
+Rohit Sharma,Rohit Sharma,RG Sharma,361.0,Top_100_batsman,Manual Reviewed
+Ross Taylor,Ross Taylor,LRPL Taylor,247.0,Top_100_batsman,Manual Reviewed
+Ryan Harris,Ryan Harris,RJ Harris,362.0,Top_100_bowlers,Exact Initial+Surname
+Sachin Tendulkar,Sachin Tendulkar,SR Tendulkar,433.0,Top_100_batsman,Exact Initial+Surname
+Sam Curran,Sam Curran,S Curran,387.0,Auction,Exact Initial+Surname
+Sanath Jayasuriya,Sanath Jayasuriya,ST Jayasuriya,441.0,Top_100_batsman,Exact Initial+Surname
+Sandeep Sharma,Sandeep Sharma,Sandeep Sharma,448.0,Top_100_bowlers,Manual Reviewed
+Sanju Samson,Sanju Samson,SV Samson,443.0,Top_100_batsman,Exact Initial+Surname
+Saurabh Tiwary,Saurabh Tiwary,SS Tiwary,440.0,Top_100_batsman,Exact Initial+Surname
+Shadab Jakati,Shadab Jakati,SB Jakati,408.0,Top_100_bowlers,Exact Initial+Surname
+Shahbaz Nadeem,Shahbaz Nadeem,S Nadeem,395.0,Top_100_bowlers,Exact Initial+Surname
+Shakib Al Hasan,Shakib Al Hasan,Shakib Al Hasan,450.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Shane Warne,Shane Warne,SK Warne,419.0,Top_100_bowlers,Exact Initial+Surname
+Shane Watson,Shane Watson,SR Watson,434.0,Auction; Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Shanthakumaran Sreesanth,Shanthakumaran Sreesanth,S Sreesanth,400.0,Top_100_bowlers,Exact Initial+Surname
+Shardul Thakur,Shardul Thakur,SN Thakur,427.0,Top_100_bowlers,Exact Initial+Surname
+Shaun Marsh,Shaun Marsh,SE Marsh,415.0,Top_100_batsman,Manual Reviewed
+Sheldon Cottrell,Sheldon Cottrell,,,Auction,Not in 2008-2017 deliveries
+Shikhar Dhawan,Shikhar Dhawan,S Dhawan,388.0,Top_100_batsman,Exact Initial+Surname
+Shimron Hetmyer,Shimron Hetmyer,S Hetmyer,391.0,Auction,Exact Initial+Surname
+Shivam Dube,Shivam Dube,,,Auction,Not in 2008-2017 deliveries
+Shreyas Gopal,Shreyas Gopal,S Gopal,390.0,Top_100_bowlers,Exact Initial+Surname
+Shreyas Iyer,Shreyas Iyer,SS Iyer,436.0,Top_100_batsman,Exact Initial+Surname
+Siddarth Kaul,Siddarth Kaul,S Kaul,392.0,Top_100_bowlers,Exact Initial+Surname
+Siddharth Trivedi,Siddharth Trivedi,SK Trivedi,418.0,Top_100_bowlers,Exact Initial+Surname
+Sourav Ganguly,Sourav Ganguly,SC Ganguly,412.0,Top_100_batsman,Exact Initial+Surname
+Sreenath Aravind,Sreenath Aravind,S Aravind,383.0,Top_100_bowlers,Exact Initial+Surname
+Steve Smith,Steve Smith,SPD Smith,432.0,Top_100_batsman,Exact Initial+Surname
+Stuart Binny,Stuart Binny,STR Binny,442.0,Top_100_batsman,Exact Initial+Surname
+Subramaniam Badrinath,Subramaniam Badrinath,S Badrinath,385.0,Top_100_batsman,Exact Initial+Surname
+Sunil Narine,Sunil Narine,SP Narine,431.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Suresh Raina,Suresh Raina,SK Raina,417.0,Top_100_batsman; Top_100_bowlers,Manual Reviewed
+Suryakumar Yadav,Suryakumar Yadav,SA Yadav,406.0,Top_100_batsman,Exact Initial+Surname
+Thisara Perera,Thisara Perera,NLTC Perera,309.0,Top_100_bowlers,Manual Reviewed
+Tillakaratne Dilshan,Tillakaratne Dilshan,TM Dilshan,470.0,Top_100_batsman,Exact Initial+Surname
+Tim Southee,Tim Southee,TG Southee,468.0,Top_100_bowlers,Exact Initial+Surname
+Tirumalasetti Suman,Tirumalasetti Suman,TL Suman,469.0,Top_100_batsman,Exact Initial+Surname
+Trent Boult,Trent Boult,TA Boult,466.0,Auction; Top_100_bowlers,Exact Initial+Surname
+Tymal Mills,Tymal Mills,TS Mills,475.0,Auction,Exact Initial+Surname
+Umesh Yadav,Umesh Yadav,UT Yadav,481.0,Top_100_bowlers,Exact Initial+Surname
+Varun Aaron,Varun Aaron,VR Aaron,488.0,Top_100_bowlers,Exact Initial+Surname
+Varun Chakaravarthy,Varun Chakaravarthy,,,Auction,Not in 2008-2017 deliveries
+Venugopal Rao,Venugopal Rao,Y Venugopal Rao,504.0,Top_100_batsman,Manual Reviewed
+Vijay Shankar,Vijay Shankar,V Shankar,486.0,Top_100_batsman,Exact Initial+Surname
+Vinay Kumar,Vinay Kumar,R Vinay Kumar,353.0,Top_100_bowlers,Manual Reviewed
+Virat Kohli,ViratKohli,V Kohli,483.0,Top_100_batsman,Manual Reviewed
+Virender Sehwag,Virender Sehwag,V Sehwag,485.0,Top_100_batsman,Exact Initial+Surname
+Wayne Parnell,Wayne Parnell,WD Parnell,497.0,Top_100_bowlers,Exact Initial+Surname
+Wriddhiman Saha,Wriddhiman Saha,WP Saha,498.0,Top_100_batsman,Exact Initial+Surname
+Yusuf Pathan,Yusuf Pathan,YK Pathan,506.0,Top_100_batsman; Top_100_bowlers,Exact Initial+Surname
+Yuvraj Singh,Yuvraj Singh,Yuvraj Singh,511.0,Auction; Top_100_batsman; Top_100_bowlers,Manual Reviewed
+Yuzvendra Chahal,Yuzvendra Chahal,YS Chahal,507.0,Top_100_bowlers,Exact Initial+Surname
+Zaheer Khan,Zaheer Khan,Z Khan,512.0,Auction; Top_100_bowlers,Exact Initial+Surname
