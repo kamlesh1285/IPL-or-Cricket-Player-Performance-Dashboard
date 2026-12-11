@@ -1,0 +1,130 @@
+erDiagram
+    DIM_SEASON {
+        INT season PK
+        INT total_matches
+        INT completed_matches
+        INT matches_with_ball_data
+        INT matches_missing_ball_data
+        INT has_full_ball_data
+        DATE season_start_date
+        DATE season_end_date
+    }
+
+    DIM_VENUE {
+        INT venue_id PK
+        VARCHAR venue_name
+        VARCHAR city
+        INT matches_hosted
+    }
+
+    DIM_TEAM {
+        INT team_id PK
+        VARCHAR team_name
+        VARCHAR raw_aliases
+    }
+
+    DIM_PLAYER {
+        INT player_id PK
+        VARCHAR player_name
+        INT is_batsman
+        INT is_bowler
+        INT is_fielder
+        INT only_in_2018_2019_pom
+    }
+
+    DIM_MATCH {
+        INT match_id PK
+        INT season FK
+        DATE match_date
+        INT venue_id FK
+        INT team1_id FK
+        INT team2_id FK
+        INT toss_winner_id FK
+        VARCHAR toss_decision
+        VARCHAR result
+        INT dl_applied
+        INT winner_id FK
+        INT win_by_runs
+        INT win_by_wickets
+        VARCHAR player_of_match
+        INT has_ball_data
+        INT is_completed_match
+    }
+
+    FACT_DELIVERIES {
+        INT delivery_id PK
+        INT match_id FK
+        INT season FK
+        INT inning
+        INT batting_team_id FK
+        INT bowling_team_id FK
+        INT over_num
+        INT ball_in_over
+        INT batsman_id FK
+        INT non_striker_id FK
+        INT bowler_id FK
+        INT is_super_over
+        INT wide_runs
+        INT bye_runs
+        INT legbye_runs
+        INT noball_runs
+        INT penalty_runs
+        INT batsman_runs
+        INT extra_runs
+        INT total_runs
+        INT player_dismissed_id FK
+        VARCHAR dismissal_kind
+        INT fielder_id FK
+        INT is_legal_ball
+        INT is_ball_faced
+        INT bowler_runs_conceded
+        INT is_bowler_wicket
+        VARCHAR match_phase
+    }
+
+    FACT_BATTING_INNINGS {
+        INT match_id PK,FK
+        INT inning PK
+        INT player_id PK,FK
+        INT season FK
+        VARCHAR batting_team
+        VARCHAR bowling_team
+        INT runs
+        INT balls_faced
+        INT fours
+        INT sixes
+        INT is_dismissed
+        VARCHAR dismissal_kind
+        INT is_not_out
+        FLOAT strike_rate
+    }
+
+    FACT_BOWLING_INNINGS {
+        INT match_id PK,FK
+        INT inning PK
+        INT player_id PK,FK
+        INT season FK
+        VARCHAR bowling_team
+        VARCHAR batting_team
+        INT legal_balls
+        FLOAT overs_decimal
+        VARCHAR overs_display
+        INT maidens
+        INT runs_conceded
+        INT wickets
+        FLOAT economy
+        FLOAT bowling_avg
+        FLOAT bowling_sr
+    }
+
+    DIM_SEASON ||--o{ DIM_MATCH : "has matches"
+    DIM_VENUE ||--o{ DIM_MATCH : "hosts"
+    DIM_TEAM ||--o{ DIM_MATCH : "plays team1/team2/toss/win"
+    DIM_MATCH ||--o{ FACT_DELIVERIES : "contains balls (2008-2017)"
+    DIM_SEASON ||--o{ FACT_DELIVERIES : "season"
+    DIM_TEAM ||--o{ FACT_DELIVERIES : "bats / bowls"
+    DIM_PLAYER ||--o{ FACT_DELIVERIES : "batsman / non_striker / bowler / dismissed / fielder"
+    DIM_MATCH ||--o{ FACT_BATTING_INNINGS : "batting innings"
+    DIM_PLAYER ||--o{ FACT_BATTING_INNINGS : "batter"
+    DIM_MATCH ||--o{ FACT_BOWLING_INNINGS : "bowling innings"
+    DIM_PLAYER ||--o{ FACT_BOWLING_INNINGS : "bowler"
