@@ -154,9 +154,10 @@ See [docs/Insights_Summary.md](docs/Insights_Summary.md) for all 9 insights:
 - [Top 10 Batters (2008–2017)](reports/charts/02_top10_batters_runs_sr.png)
 - [Top 10 Bowlers (2008–2017)](reports/charts/03_top10_bowlers_wickets_econ.png)
 
-### Power BI Dashboard Screenshots *(Placeholder — Add after building `.pbix` on Windows)*
-- `reports/charts/powerbi_page1_overview.png` *(to be added)*
-- `reports/charts/powerbi_page2_player_cards.png` *(to be added)*
-- `reports/charts/powerbi_page3_top_performers.png` *(to be added)*
-- `reports/charts/powerbi_page4_comparison.png` *(to be added)*
-- `reports/charts/powerbi_page5_team_venue.png` *(to be added)*
+### Power BI Dashboard Previews & Final Submission Report
+- [Final Submission Report (PDF)](reports/IPL_Player_Performance_Dashboard_Final_Submission.pdf)
+- [Page 1 — Overview](reports/charts/powerbi_page1_overview.png)
+- [Page 2 — Player Cards](reports/charts/powerbi_page2_player_cards.png)
+- [Page 3 — Top Performers by Season](reports/charts/powerbi_page3_top_performers.png)
+- [Page 4 — Player Comparison](reports/charts/powerbi_page4_comparison.png)
+- [Page 5 — Team & Venue View](reports/charts/powerbi_page5_team_venue.png)
